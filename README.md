@@ -68,6 +68,19 @@ Software for pastors, church administrators, communications staff, and tech and 
 
 ## Worship, lyrics & slides
 
+- [CCLI SongSelect](https://songselect.ccli.com) - Worship song lyrics, chord charts, and sheet music downloads.
+- [EasyWorship](https://easyworship.com) - Church presentation software for lyrics, scripture, and media on Mac and Windows.
+- [FreeShow](https://freeshow.app) - Free, open-source presentation software for songs, slides, and media.
+- [MediaShout](https://mediashout.com) - Church presentation software for lyrics, scripture, and media, sold as a one-time purchase.
+- [MultiTracks](https://www.multitracks.com) - Multitracks, charts, patches, and rehearsal resources for worship teams.
+- [OpenLP](https://openlp.org) - Free, open-source worship presentation software for churches.
+- [Planning Center Services](https://www.planningcenter.com/services) - Worship service planning and volunteer team scheduling.
+- [PraiseCharts](https://www.praisecharts.com) - Sheet music, chord charts, and orchestrations for worship songs.
+- [Proclaim](https://proclaim.logos.com) - Cloud-based church presentation software for slides, sermons, and streaming.
+- [ProPresenter](https://renewedvision.com/propresenter) - Live presentation and production software for lyrics, slides, and video.
+- [Quelea](https://quelea.org) - Free, open-source church projection software for lyrics and Bible passages.
+- [WorshipTools](https://www.worshiptools.com) - Free software suite for worship teams, including presenter, planning, charts, and rehearsal.
+
 ## Volunteers, scheduling & serving
 
 ## Bible & study
