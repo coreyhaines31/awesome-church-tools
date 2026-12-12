@@ -115,6 +115,15 @@ Software for pastors, church administrators, communications staff, and tech and 
 
 ## Communications & texting
 
+- [Canva Nonprofits](https://www.canva.com/nonprofits/) - Free Canva Pro access for eligible nonprofits, for up to 50 users.
+- [Constant Contact](https://www.constantcontact.com) - Email, SMS, and social media marketing for small businesses and nonprofits.
+- [Flocknote](https://flocknote.com) - Church email, texting, household database, and online giving, free for up to 40 members.
+- [Mailchimp](https://mailchimp.com) - Email and SMS marketing platform.
+- [Planning Center Publishing](https://www.planningcenter.com/publishing) - Content editor for the Church Center app and web pages.
+- [Subsplash Messaging](https://www.subsplash.com/product/messaging-for-churches) - Church groups, chat, and prayer requests with content filtering.
+- [Text In Church](https://textinchurch.com) - Church texting, email, and calling with guest follow-up tools.
+- [Tithely Messaging](https://get.tithe.ly/product/church-text-messaging-and-email) - Church texting and email with keyword sign-ups and 250 free texts monthly.
+
 ## Church apps & discipleship
 
 ## Safety, check-in & kids ministry
