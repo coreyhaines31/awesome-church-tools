@@ -126,6 +126,15 @@ Software for pastors, church administrators, communications staff, and tech and 
 
 ## Church apps & discipleship
 
+- [Abide](https://abide.com) - Christian meditation, prayer, and sleep app.
+- [Church Center](https://www.planningcenter.com/church-center) - Free congregation app for check-in, giving, groups, and event sign-ups with Planning Center.
+- [Gloo](https://gloo.com) - Technology platform with ministry tools and AI for churches and faith organizations.
+- [Glorify](https://www.glorify.global/app-home) - Christian daily devotional app with Bible passages, meditations, and guided prayers.
+- [Hallow](https://hallow.com) - Catholic prayer and meditation app with Bible and sleep content.
+- [Lectio 365](https://lectio365.com) - Free daily prayer app from 24-7 Prayer with morning, midday, and night devotionals.
+- [Pray.com](https://www.pray.com) - Christian daily prayers, Bible stories, podcasts, and meditations.
+- [Subsplash](https://www.subsplash.com) - Church platform for apps, websites, giving, and church management.
+
 ## Safety, check-in & kids ministry
 
 ## Admin, accounting & nonprofit programs
