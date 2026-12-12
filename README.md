@@ -32,6 +32,19 @@ Software for pastors, church administrators, communications staff, and tech and 
 
 ## Giving & online donations
 
+- [Anedot](https://www.anedot.com) - Online giving, fundraising, and event software for nonprofits, churches, and campaigns.
+- [Donorbox](https://donorbox.org) - Donation forms, fundraising pages, and donor management for nonprofits.
+- [easyTithe](https://www.easytithe.com) - Online giving, tracking, and reporting software for churches.
+- [Givebutter](https://givebutter.com) - Fundraising, marketing, and donor management platform for nonprofits.
+- [Givelify](https://www.givelify.com) - Mobile and online giving app for churches and nonprofits.
+- [Milestone Meter](https://milestonemeter.com) - Live campaign progress pages and embeddable progress bars for church fundraising (by Corey).
+- [Overflow](https://www.overflow.co) - Giving platform for churches and ministries, including stock and other non-cash gifts.
+- [Planning Center Giving](https://www.planningcenter.com/giving) - Online giving and donation reporting connected to Planning Center.
+- [Pushpay](https://pushpay.com) - Church engagement platform for giving, custom apps, analytics, and live streaming.
+- [Subsplash Giving](https://www.subsplash.com/product/online-giving) - Church giving by app, text, ACH, stock, and crypto, with donor management.
+- [Tithely Giving](https://get.tithe.ly/product/online-giving-for-churches) - Online, mobile app, and text giving tools for churches.
+- [Zeffy](https://www.zeffy.com) - Nonprofit fundraising platform for donations, events, memberships, and a donor CRM.
+
 ## Websites
 
 ## Streaming & video
