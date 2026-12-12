@@ -83,6 +83,11 @@ Software for pastors, church administrators, communications staff, and tech and 
 
 ## Volunteers, scheduling & serving
 
+- [Ministry Way](https://www.ministryway.com) - Church volunteer management that matches members to ministries from survey answers (by Corey).
+- [SignUpGenius](https://www.signupgenius.com) - Online sign-up sheets for volunteers, events, and fundraisers.
+- [Spiritual Gifts](https://knowmygifts.com) - Custom spiritual gifts tests for congregations, with scored results (by Corey).
+- [VolunteerLocal](https://www.volunteerlocal.com) - Volunteer database, scheduling, communication, and reporting platform for organizations.
+
 ## Bible & study
 
 ## Bible data & developer APIs
