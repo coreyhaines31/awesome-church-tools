@@ -105,6 +105,14 @@ Software for pastors, church administrators, communications staff, and tech and 
 
 ## Bible data & developer APIs
 
+- [API.Bible](https://api.bible) - REST API for many Bible translations, with licensing handled for developers.
+- [Awesome Bible Data](https://github.com/jcuenod/awesome-bible-data) - Curated list of generously licensed Bible data.
+- [ESV API](https://api.esv.org) - Crossway's API for ESV text, audio, and search, free for non-commercial use.
+- [Open Scriptures](https://openscriptures.org) - Platform for developing open, linked scriptural data and its applications.
+- [OpenBible.info](https://www.openbible.info) - Basic Bible data available free to remix and reuse.
+- [SWORD Project](https://crosswire.org/sword/) - CrossWire's free, open-source project for cross-platform Bible software tools.
+- [YouVersion Platform](https://developers.youversion.com) - Bible SDKs and APIs from YouVersion for developers.
+
 ## Communications & texting
 
 ## Church apps & discipleship
