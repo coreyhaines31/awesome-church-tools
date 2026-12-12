@@ -90,6 +90,19 @@ Software for pastors, church administrators, communications staff, and tech and 
 
 ## Bible & study
 
+- [Accordance](https://www.accordancebible.com) - Bible study software with original-language tools for Mac, Windows, iOS, and Android.
+- [Bible Gateway](https://www.biblegateway.com) - Searchable online Bible in over 150 versions and 50 languages.
+- [Bible History Chart](https://biblehistorychart.org) - Free interactive timeline of Bible history alongside world empires and religions (by Corey).
+- [Bible Hub](https://biblehub.com) - Online Bible study suite with Greek and Hebrew tools, concordances, and commentaries.
+- [BibleProject](https://bibleproject.com) - Free videos and resources for studying the story of the Bible.
+- [Blue Letter Bible](https://www.blueletterbible.org) - Online Bible with lexicons, commentaries, concordances, and original-language tools.
+- [e-Sword](https://www.e-sword.net) - Free Bible study app for Windows.
+- [Logos](https://www.logos.com) - Bible study platform with a digital library and original-language tools.
+- [Olive Tree](https://www.olivetree.com) - Bible study app for iOS, Android, Mac, and Windows that works offline.
+- [Scholion Bible](https://scholionbible.com) - Free study Bible with original words, commentary, cross-references, maps, and reading plans (by Corey).
+- [STEP Bible](https://www.stepbible.org) - Free Bible study software with Greek and Hebrew lexicons and interlinear Bibles.
+- [YouVersion](https://www.youversion.com) - Free Bible apps and digital tools for people, churches, and ministries.
+
 ## Bible data & developer APIs
 
 ## Communications & texting
