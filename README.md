@@ -57,6 +57,15 @@ Software for pastors, church administrators, communications staff, and tech and 
 
 ## Streaming & video
 
+- [BoxCast](https://www.boxcast.com) - Live video streaming and production platform for churches, schools, and organizations.
+- [Church Online Platform](https://churchonlineplatform.com) - Free platform for hosting online church services with volunteer hosts and live prayer.
+- [Dacast](https://www.dacast.com) - Live streaming and video hosting platform for scheduled broadcasts.
+- [OBS Studio](https://obsproject.com) - Free, open-source software for video recording and live streaming.
+- [Resi](https://resi.io) - Live streaming and video platform for churches, events, and schools.
+- [Restream](https://restream.io) - Browser-based live streaming studio that multistreams to many platforms.
+- [StreamingChurch.tv](https://streamingchurch.tv) - Church live streaming service with Roku and Apple TV channels.
+- [Vimeo](https://vimeo.com/features/livestreaming) - Video platform with live streaming from the browser or the Vimeo app.
+
 ## Worship, lyrics & slides
 
 ## Volunteers, scheduling & serving
