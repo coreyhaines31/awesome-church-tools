@@ -144,6 +144,14 @@ Software for pastors, church administrators, communications staff, and tech and 
 
 ## Admin, accounting & nonprofit programs
 
+- [Aplos](https://www.aplos.com) - Fund accounting software for nonprofits and churches.
+- [Bloomerang](https://bloomerang.com) - Fundraising, donor CRM, and volunteer software for nonprofits.
+- [Google for Nonprofits](https://www.google.com/nonprofits/) - No-cost and discounted Google products for eligible nonprofits.
+- [Gusto](https://gusto.com) - Payroll, benefits, and HR software for small businesses.
+- [Microsoft for Nonprofits](https://nonprofit.microsoft.com) - Microsoft grants and discounts for eligible nonprofits.
+- [Shelby Systems](https://www.shelbysystems.com) - Church management software with membership and financial tools.
+- [TechSoup](https://www.techsoup.org) - Nonprofit offering discounted software, hardware, and services to eligible nonprofits.
+
 ## Disclosure
 
 Entries marked "(by Corey)" are Corey Haines' own products. There are no affiliate, referral, or tracking links anywhere in this list. Listings cannot be bought, and placement is alphabetical.
