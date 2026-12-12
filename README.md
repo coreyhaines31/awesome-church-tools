@@ -139,6 +139,7 @@ Software for pastors, church administrators, communications staff, and tech and 
 - [MinistrySafe](https://ministrysafe.com) - Child safety system for ministries to reduce the risk of child sexual abuse.
 - [Planning Center Check-Ins](https://www.planningcenter.com/check-ins) - Child and volunteer check-in and attendance for churches.
 - [Protect My Ministry](https://www.protectmyministry.com) - Background checks and volunteer screening for churches.
+- [Safehold](https://safehold.app) - Children's ministry check-in system for churches (by Corey).
 - [Sterling Volunteers](https://www.sterlingvolunteers.com) - Volunteer screening and background checks for nonprofits and service organizations.
 
 ## Admin, accounting & nonprofit programs
