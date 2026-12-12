@@ -21,6 +21,15 @@ Software for pastors, church administrators, communications staff, and tech and 
 
 ## Church management (ChMS)
 
+- [Breeze](https://www.breezechms.com) - Church management software for people, events, giving, and attendance, now Tithely Church Management.
+- [ChurchApps](https://churchapps.org) - Free, open-source church apps, including B1 Church for members, giving, and groups.
+- [ChurchCRM](https://churchcrm.io) - Free, open-source, self-hosted church management for people, groups, attendance, and giving.
+- [ChurchTrac](https://www.churchtrac.com) - Church management software for membership, giving, accounting, check-in, groups, and events.
+- [MinistryPlatform](https://www.acstechnologies.com/ministryplatform/) - Church management software for large churches, dioceses, and denominational offices.
+- [Planning Center](https://www.planningcenter.com) - Integrated church management apps for people, services, events, groups, and communication.
+- [Rock RMS](https://www.rockrms.com) - Open-source church management system, hosted in the cloud or on your own servers.
+- [Tithely](https://get.tithe.ly) - All-in-one church software for giving, people, messaging, apps, and websites.
+
 ## Giving & online donations
 
 ## Websites
