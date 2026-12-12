@@ -47,6 +47,14 @@ Software for pastors, church administrators, communications staff, and tech and 
 
 ## Websites
 
+- [Church Plugins](https://churchplugins.com) - WordPress plugins for church sermons, groups, staff, livestreams, and locations.
+- [Church Website Studio](https://churchwebsitestudio.com) - Custom church website design focused on helping first-time visitors plan a visit (by Corey).
+- [Clover](https://www.ministrybrands.com/clover) - Church website builder from Ministry Brands.
+- [Ekklesia360](https://www.ekklesia360.com) - Church websites built on the Ekklesia360 content management system.
+- [Squarespace](https://www.squarespace.com) - Website builder with templates, hosting, and domains.
+- [Webflow](https://webflow.com) - Visual website builder with a CMS and hosting.
+- [WordPress](https://wordpress.org) - Open-source software for building websites and blogs.
+
 ## Streaming & video
 
 ## Worship, lyrics & slides
