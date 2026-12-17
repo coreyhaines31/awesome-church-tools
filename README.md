@@ -9,6 +9,7 @@ Software for pastors, church administrators, communications staff, and tech and 
 - [Websites](#websites)
 - [Streaming & video](#streaming--video)
 - [Worship, lyrics & slides](#worship-lyrics--slides)
+- [Translation & captions](#translation--captions)
 - [Volunteers, scheduling & serving](#volunteers-scheduling--serving)
 - [Bible & study](#bible--study)
 - [Bible data & developer APIs](#bible-data--developer-apis)
@@ -79,6 +80,10 @@ Software for pastors, church administrators, communications staff, and tech and 
 - [ProPresenter](https://renewedvision.com/propresenter) - Live presentation and production software for lyrics, slides, and video.
 - [Quelea](https://quelea.org) - Free, open-source church projection software for lyrics and Bible passages.
 - [WorshipTools](https://www.worshiptools.com) - Free software suite for worship teams, including presenter, planning, charts, and rehearsal.
+
+## Translation & captions
+
+- [Roomlingo](https://roomlingo.app) - Live sermon translation and captions on listeners' phones by QR code, 55 languages.
 
 ## Volunteers, scheduling & serving
 
