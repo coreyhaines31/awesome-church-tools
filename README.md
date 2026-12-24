@@ -72,6 +72,7 @@ Software for pastors, church administrators, communications staff, and tech and 
 - [FreeShow](https://freeshow.app) - Free, open-source presentation software for songs, slides, and media.
 - [MediaShout](https://mediashout.com) - Church presentation software for lyrics, scripture, and media, sold as a one-time purchase.
 - [MultiTracks](https://www.multitracks.com) - Song multitracks, charts, patches, and rehearsal mixes for worship teams.
+- [myPresenter](https://mypresenter.gkbj.org) - Free, open-source church presentation software for lyrics, scripture, slides, and video.
 - [OpenLP](https://openlp.org) - Free, open-source worship presentation software for churches.
 - [Planning Center Services](https://www.planningcenter.com/services) - Worship service planning and volunteer team scheduling.
 - [PraiseCharts](https://www.praisecharts.com) - Sheet music, chord charts, and orchestrations for worship songs.
