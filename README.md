@@ -78,6 +78,7 @@ Software for pastors, church administrators, communications staff, and tech and 
 - [Proclaim](https://proclaim.logos.com) - Cloud-based church presentation software for slides, sermons, and streaming.
 - [ProPresenter](https://renewedvision.com/propresenter) - Live presentation and production software for lyrics, slides, and video.
 - [Quelea](https://quelea.org) - Free, open-source church projection software for lyrics and Bible passages.
+- [Worship Badi](https://worship.tellbadi.com) - Free, open-source church projection software for lyrics and Bible verses.
 - [WorshipTools](https://www.worshiptools.com) - Free software suite for worship teams, including presenter, planning, charts, and rehearsal.
 
 ## Volunteers, scheduling & serving
